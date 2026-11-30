@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anomaly detection for period-end journal entries | CFO Office 365</title>
+<meta name="description" content="Close Guard scores every period-end journal entry and explains each flag in plain words. A live demo runs on made-up data.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://cfooffice365.com/anomaly-detection.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CFO Office 365">
+<meta property="og:title" content="Every period-end entry, scored and explained">
+<meta property="og:description" content="Close Guard flags risky period-end journal entries and tells reviewers why, in plain words. Live demo available.">
+<meta property="og:url" content="https://cfooffice365.com/anomaly-detection.html">
+<meta property="og:image" content="https://cfooffice365.com/assets/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"Anomaly detection for period-end journal entries","url":"https://cfooffice365.com/anomaly-detection.html","publisher":{"@type":"Organization","name":"CFO Office 365"}}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="CFO Office 365, home">CFO Office <b>365</b></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="consolidation.html">Consolidation</a>
+      <a href="anomaly-detection.html">Anomaly detection</a>
+      <a href="index.html#founder">Founder</a>
+      <a href="index.html#insights">Writing</a>
+      <a href="index.html#contact">Contact</a>
+      <a class="btn" href="mailto:narender@cfooffice365.com?subject=Consolidation%20early%20access&amp;body=Hello%20Naren%2C%0D%0A%0D%0AI%27d%20like%20to%20join%20the%20early-access%20list%20for%20the%20consolidation%20application.%0D%0A%0D%0AName%3A%0D%0ACompany%3A%0D%0ANumber%20of%20legal%20entities%3A%0D%0ACurrencies%3A%0D%0AHow%20I%20consolidate%20today%3A%0D%0A">Join early access</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section aria-labelledby="anomaly-title">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <h1 class="page-title" id="anomaly-title">Every period-end entry, scored and explained</h1>
+        <p class="lead mt20">Mistakes and manipulation rarely sit in routine postings. They sit in the late, manual, hand-keyed adjustments made as the books close: backdated into a closed month, lightly described, posted by someone who rarely posts. Close Guard looks at those first.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Checks live today</dt><dd>80, across timing, people, accounts, amounts, wording and recurrence. More are in build.</dd></div>
+        <div><dt>What it reads</dt><dd>A general ledger export from your ERP or accounting system, with your chart of accounts, users and period dates.</dd></div>
+        <div><dt>What you get</dt><dd>A ranked review queue. Each entry carries a score, a risk tier and the reasons behind it.</dd></div>
+        <div><dt>Who uses it</dt><dd>Analysts, reviewers and auditors, each with their own permissions.</dd></div>
+        <div><dt>Security basics</dt><dd>Password plus authenticator code, an audit log of every action, and a separate private schema for each customer's data.</dd></div>
+      </dl>
+    </div>
+
+    <h3 class="sub">What it looks at</h3>
+    <ul class="ruled">
+      <li><strong>Timing</strong><span>Entries created after period end, backdated into a closed month, posted after a period was reopened, or at odd hours.</span></li>
+      <li><strong>People and approvals</strong><span>Self-approved entries, posting by senior executives, amounts just under an approval limit, former employees and people who rarely post.</span></li>
+      <li><strong>Accounts</strong><span>Suspense and plug accounts, estimates and reserves, intercompany, brand-new accounts, and pairings of accounts that have never been used together.</span></li>
+      <li><strong>Amounts</strong><span>Round numbers, amounts far outside an account's history, repeats of an earlier adjustment, and unusual digit patterns.</span></li>
+      <li><strong>Wording</strong><span>Narration such as "plug", "to be reconciled later" or "adjust to forecast", and entries with no description at all.</span></li>
+      <li><strong>Recurrence</strong><span>The same late entry every month, or a reserve released in the same direction at every period-end.</span></li>
+      <li><strong>Origin</strong><span>Manual journals posted to accounts that normally receive system postings, such as cash or receivables.</span></li>
+      <li><strong>Cut-off and reversals</strong><span>Large period-end entries that are reversed after the period ends.</span></li>
+    </ul>
+
+    <h3 class="sub">What your team sees</h3>
+    <div class="shots">
+      <figure class="figure">
+        <a href="assets/img/dashboard-window.webp" aria-label="Open this screenshot at full size"><img src="assets/img/dashboard-window.webp" width="2000" height="1250" loading="lazy" alt="The Close Guard dashboard for November 2026 showing entries analysed, entries flagged for review, a bar chart by risk tier and a bar chart by type of finding."></a>
+        <figcaption>The dashboard for a closing period: how many entries were analysed, how many were flagged, and where the risk sits.</figcaption>
+      </figure>
+      <figure class="figure">
+        <a href="assets/img/review-window.webp" aria-label="Open this screenshot at full size"><img src="assets/img/review-window.webp" width="2000" height="1250" loading="lazy" alt="The Close Guard review screen with a ranked queue of flagged entries on the left and the selected entry's reasons on the right."></a>
+        <figcaption>The review screen: flagged entries ranked by score, each with its reasons. Reviewers can mark entries from the keyboard. Company and data are made up.</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="sub">Eight situations it is built to catch</h3>
+    <table class="cases">
+      <thead><tr><th scope="col">Situation</th><th scope="col">What Close Guard notices</th></tr></thead>
+      <tbody>
+        <tr><td>Backdated after period end</td><td>An entry created days after close, dated inside the closed period, by someone who rarely posts.</td></tr>
+        <tr><td>A reopened period</td><td>Entries posted in the hours a closed month was reopened, especially after business hours.</td></tr>
+        <tr><td>The suspense plug</td><td>A manual entry to a suspense or plug account with wording like "to be reconciled later", reversed next month.</td></tr>
+        <tr><td>One-way reserve releases</td><td>A reserve reduced in the same direction at every period-end.</td></tr>
+        <tr><td>Just under the limit</td><td>Amounts that sit a hair below a person's approval limit, again and again.</td></tr>
+        <tr><td>Crossing a target</td><td>An adjustment that moves a key metric over a budget, covenant or bonus threshold.</td></tr>
+        <tr><td>Senior or self-approved posting</td><td>Executives posting manual entries, or a preparer approving their own work.</td></tr>
+        <tr><td>Expenses moved to the balance sheet</td><td>Operating costs capitalised or deferred at period-end.</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="sub">How it learns from your reviewers</h3>
+    <ol class="steps">
+      <li><span><strong>Your reviewers mark each flag</strong> as a real issue, needs more information, or not an issue.</span></li>
+      <li><span><strong>The system weighs the checks for your company.</strong> Checks your reviewers confirm count for more; checks they keep dismissing count for less, within fixed limits.</span></li>
+      <li><span><strong>A change is tested on past decisions</strong> and needs a named person's approval before it takes effect.</span></li>
+      <li><span><strong>Any change can be rolled back,</strong> and every step is recorded in the audit log.</span></li>
+    </ol>
+
+    <p class="note">The demo runs on a made-up ledger of about 100,000 lines, so its results say nothing about how the checks perform on your books. That is measured in a pilot: I run Close Guard on a closed period of your ledger and your reviewers judge what it flagged.</p>
+
+    <div class="panel mt48">
+      <div>
+        <h3>See it working</h3>
+        <p>The demo holds a fictional company's ledger for September to November 2026, with November analysed. Sign-in is by invitation, so I can set you up with a reviewer or auditor role.</p>
+      </div>
+      <div class="actions">
+        <a class="btn" href="mailto:narender@cfooffice365.com?subject=Close%20Guard%20demo%20access&amp;body=Hello%20Naren%2C%0D%0A%0D%0AI%27d%20like%20access%20to%20the%20Close%20Guard%20demo.%0D%0A%0D%0AName%3A%0D%0ACompany%3A%0D%0ARole%3A%0D%0A">Request demo access</a>
+        <a class="btn quiet" href="https://demo.cfooffice365.org">Open the demo</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="tint" aria-labelledby="cons-link-title">
+  <div class="wrap split">
+    <div><h2 id="cons-link-title">Also from CFO Office 365</h2></div>
+    <div>
+      <p class="lead">A consolidation application for small and mid-sized groups is under construction. It is the larger of my two products.</p>
+      <div class="actions"><a class="btn quiet" href="consolidation.html">See what it will do</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot">
+    <p>&copy; <span id="year">2026</span> CFO Office 365. This site uses no cookies and no analytics. The anomaly detection demo runs on made-up data.</p>
+    <p><a href="consolidation.html">Consolidation</a> &nbsp; <a href="anomaly-detection.html">Anomaly detection</a> &nbsp; <a href="index.html#founder">Founder</a> &nbsp; <a href="index.html#insights">Writing</a></p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
