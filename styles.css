@@ -205,3 +205,24 @@ section { padding: clamp(64px, 9vw, 112px) 0; }
 .cols2 { columns: 2; column-gap: 32px; margin: 16px 0 0; }
 .cols2 li { break-inside: avoid; }
 @media (max-width: 920px) { .products.lead-first { grid-template-columns: 1fr; } .cols2 { columns: 1; } }
+
+/* contact list */
+.mail-s { font: 600 1.35rem/1.3 var(--serif); letter-spacing: -0.005em; word-break: break-word; }
+.facts dd .muted { font-size: 0.93rem; }
+
+/* demo environments table */
+.env { width: 100%; border-collapse: collapse; font-size: 1rem; }
+.env th { text-align: left; font: 600 0.92rem var(--sans); color: var(--muted); padding: 0 24px 12px 0; border-bottom: 2px solid var(--ink); }
+.env td { padding: 16px 24px 16px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.env td:first-child { font-weight: 600; color: var(--ink); width: 16%; }
+@media (max-width: 700px) {
+  .env, .env tbody, .env tr, .env td { display: block; width: 100%; }
+  .env thead { display: none; }
+  .env tr { border-bottom: 1px solid var(--rule); padding: 14px 0; }
+  .env td { border: 0; padding: 4px 0; }
+  .env td:first-child { width: 100%; padding-bottom: 6px; }
+  .env td::before { content: attr(data-label); display: block; font-weight: 600; color: var(--ink); font-size: 0.9rem; }
+  .env td:first-child::before { content: none; }
+}
+
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
