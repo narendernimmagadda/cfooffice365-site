@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a demo | CFOoffice365</title>
+<meta name="description" content="Tell us about your group and how you close today, and we will tailor a Consolidation Studio demo to it.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://cfooffice365.com/request-demo.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CFOoffice365">
+<meta property="og:title" content="Request a Consolidation Studio demo">
+<meta property="og:description" content="Tell us about your group and how you close today, and we will tailor the demo to it.">
+<meta property="og:url" content="https://cfooffice365.com/request-demo.html">
+<meta property="og:image" content="https://cfooffice365.com/assets/img/og-image.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="CFOoffice365, home"><img src="assets/img/logo-horizontal.svg" alt="CFOoffice365" width="218" height="40"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="consolidation.html">Consolidation</a>
+      <a href="anomaly-detection.html">Anomaly detection</a>
+      <a href="index.html#insights">Writing</a>
+      <a href="index.html#contact">Contact</a>
+      <a class="btn" href="request-demo.html" aria-current="page">Request a demo</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="form-page" aria-labelledby="form-title">
+  <div class="wrap form-wrap">
+    <div class="form-intro">
+      <p class="status">Consolidation Studio</p>
+      <h1 id="form-title" class="page-title">Request a demo</h1>
+      <p class="lead mt20">Tell us a little about your group and how you close today. We use your answers to build the demo around your situation, and we will reply to arrange a time.</p>
+      <p class="muted small">It takes about two minutes. Only your work email and the questions marked <span class="req" aria-hidden="true">*</span> are required.</p>
+    </div>
+
+    <!--
+      Delivery: with no data-endpoint, demo-form.js opens the visitor's email app with
+      the answers filled in, addressed to data-mailto. To receive submissions directly
+      instead, set data-endpoint to a form service URL (for example a Formspree form)
+      and add that origin to form-action in the Content-Security-Policy above.
+    -->
+    <form id="demo-form" class="demo-form" data-mailto="sales@cfooffice365.com" data-endpoint="" method="post" novalidate>
+
+      <fieldset>
+        <legend>Your details</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="f-email">Work email <span class="req" aria-hidden="true">*</span></label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-err">
+            <p class="err" id="f-email-err" hidden>Please enter a valid email address.</p>
+          </div>
+          <div class="field">
+            <label for="f-name">Name <span class="opt">optional</span></label>
+            <input id="f-name" name="name" type="text" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="f-phone">Phone <span class="opt">optional</span></label>
+            <div class="phone-group">
+              <select id="f-phone-cc" name="phone_cc" aria-label="Country code">
+                <option value="+1" selected>United States (+1)</option>
+                <option value="+1">Canada (+1)</option>
+                <option value="+44">United Kingdom (+44)</option>
+                <option value="+91">India (+91)</option>
+                <option value="+61">Australia (+61)</option>
+                <option value="+65">Singapore (+65)</option>
+                <option value="+971">UAE (+971)</option>
+                <option value="+49">Germany (+49)</option>
+                <option value="+33">France (+33)</option>
+                <option value="+81">Japan (+81)</option>
+                <option value="+86">China (+86)</option>
+                <option value="+27">South Africa (+27)</option>
+              </select>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel-national" inputmode="tel" placeholder="628 400 3212" aria-describedby="f-phone-hint">
+            </div>
+            <p class="hint" id="f-phone-hint">If you would like a call. Choose your country code, then enter just the number.</p>
+          </div>
+          <div class="field">
+            <label for="f-company">Company <span class="opt">optional</span></label>
+            <input id="f-company" name="company" type="text" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="f-role">Role <span class="opt">optional</span></label>
+            <select id="f-role" name="role">
+              <option value="">Choose…</option>
+              <option>CFO / Finance Director</option>
+              <option>Group Controller</option>
+              <option>Finance Manager</option>
+              <option>Consolidation / Reporting lead</option>
+              <option>Auditor / Advisor</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-country">Country <span class="opt">optional</span></label>
+            <input id="f-country" name="country" type="text" autocomplete="country-name">
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your group today</legend>
+
+        <div class="field">
+          <label for="f-method">1. How do you run monthly consolidations today? <span class="req" aria-hidden="true">*</span></label>
+          <select id="f-method" name="method" required aria-describedby="f-method-err">
+            <option value="">Choose…</option>
+            <option>Excel / spreadsheets</option>
+            <option>ERP consolidation module (SAP, Oracle, D365…)</option>
+            <option>Dedicated consolidation tool (OneStream, Prophix…)</option>
+            <option>Outsourced to an accountant or firm</option>
+            <option>Other</option>
+          </select>
+          <p class="err" id="f-method-err" hidden>Please choose one.</p>
+        </div>
+
+        <div class="q">2. How complex is your group?</div>
+        <div class="grid3">
+          <div class="field">
+            <label for="f-entities">Legal entities <span class="req" aria-hidden="true">*</span></label>
+            <select id="f-entities" name="entities" required aria-describedby="f-entities-err">
+              <option value="">Choose…</option>
+              <option>1–5</option><option>6–20</option><option>21–50</option><option>More than 50</option>
+            </select>
+            <p class="err" id="f-entities-err" hidden>Please choose one.</p>
+          </div>
+          <div class="field">
+            <label for="f-currencies">Currencies <span class="req" aria-hidden="true">*</span></label>
+            <select id="f-currencies" name="currencies" required aria-describedby="f-currencies-err">
+              <option value="">Choose…</option>
+              <option>1</option><option>2–5</option><option>6 or more</option>
+            </select>
+            <p class="err" id="f-currencies-err" hidden>Please choose one.</p>
+          </div>
+          <div class="field">
+            <label for="f-ic">Intercompany volume <span class="opt">optional</span></label>
+            <select id="f-ic" name="intercompany">
+              <option value="">Choose…</option>
+              <option>None</option><option>Some</option><option>Heavy</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="q" id="q-gaap">3. How many books of account do you report under? <span class="opt">optional, tick all that apply</span></span>
+          <div class="checks" role="group" aria-labelledby="q-gaap">
+            <label><input type="checkbox" name="standards" value="US GAAP"> US GAAP</label>
+            <label><input type="checkbox" name="standards" value="IFRS"> IFRS</label>
+            <label><input type="checkbox" name="standards" value="Tax"> Tax</label>
+            <label><input type="checkbox" name="standards" value="Management"> Management</label>
+            <label><input type="checkbox" name="standards" value="Others"> Others</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="q" id="q-erp">4. Which accounting systems do your entities use? <span class="opt">optional, tick all that apply</span></span>
+          <div class="checks" role="group" aria-labelledby="q-erp">
+            <label><input type="checkbox" name="systems" value="SAP"> SAP</label>
+            <label><input type="checkbox" name="systems" value="Oracle"> Oracle</label>
+            <label><input type="checkbox" name="systems" value="Microsoft Dynamics 365"> Dynamics 365</label>
+            <label><input type="checkbox" name="systems" value="Zoho Books"> Zoho Books</label>
+            <label><input type="checkbox" name="systems" value="NetSuite"> NetSuite</label>
+            <label><input type="checkbox" name="systems" value="QuickBooks / Xero"> QuickBooks / Xero</label>
+            <label><input type="checkbox" name="systems" value="Other"> Other</label>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Close and audit</legend>
+
+        <div class="field">
+          <label for="f-days">5. How many working days does your month-end close take? <span class="opt">optional</span></label>
+          <select id="f-days" name="close_days">
+            <option value="">Choose…</option>
+            <option>Under 5</option><option>5–10</option><option>More than 10</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <span class="q" id="q-sched">6. How do you prepare these supporting schedules for close and audit today? <span class="opt">optional</span></span>
+          <div class="sched" role="group" aria-labelledby="q-sched">
+            <div class="sched-row">
+              <label for="s-fctr">FCTR proof</label>
+              <select id="s-fctr" name="sched_fctr" data-label="FCTR proof"><option value="">Choose…</option><option>Manually in Excel</option><option>From the ERP or another tool</option><option>Not prepared today</option></select>
+            </div>
+            <div class="sched-row">
+              <label for="s-cfs">Consolidated cash flow statement</label>
+              <select id="s-cfs" name="sched_cfs" data-label="Consolidated cash flow statement"><option value="">Choose…</option><option>Manually in Excel</option><option>From the ERP or another tool</option><option>Not prepared today</option></select>
+            </div>
+            <div class="sched-row">
+              <label for="s-icr">Intercompany reconciliation</label>
+              <select id="s-icr" name="sched_ic" data-label="Intercompany reconciliation"><option value="">Choose…</option><option>Manually in Excel</option><option>From the ERP or another tool</option><option>Not prepared today</option></select>
+            </div>
+            <div class="sched-row">
+              <label for="s-nci">Minority interest (NCI) working</label>
+              <select id="s-nci" name="sched_nci" data-label="Minority interest (NCI) working"><option value="">Choose…</option><option>Manually in Excel</option><option>From the ERP or another tool</option><option>Not prepared today</option></select>
+            </div>
+            <div class="sched-row">
+              <label for="s-trail">Data trail from group numbers to entity trial balances</label>
+              <select id="s-trail" name="sched_trail" data-label="Data trail to entity TB"><option value="">Choose…</option><option>Manually in Excel</option><option>From the ERP or another tool</option><option>Not prepared today</option></select>
+            </div>
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="q" id="q-pain">7. What are your biggest pain points? <span class="opt">optional, pick up to two</span></span>
+          <div class="checks" role="group" aria-labelledby="q-pain" id="pain-group">
+            <label><input type="checkbox" name="pain" value="Speed of close"> Speed of close</label>
+            <label><input type="checkbox" name="pain" value="Intercompany eliminations"> Intercompany eliminations</label>
+            <label><input type="checkbox" name="pain" value="Currency translation"> Currency translation</label>
+            <label><input type="checkbox" name="pain" value="Audit trail"> Audit trail</label>
+            <label><input type="checkbox" name="pain" value="Board / MIS reporting"> Board / MIS reporting</label>
+            <label><input type="checkbox" name="pain" value="Too much manual work"> Too much manual work</label>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your plans</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="f-when">8. When are you planning to adopt a solution? <span class="req" aria-hidden="true">*</span></label>
+            <select id="f-when" name="timeframe" required aria-describedby="f-when-err">
+              <option value="">Choose…</option>
+              <option>Within 3 months</option><option>In 3–6 months</option><option>In 6–12 months</option><option>Just exploring</option>
+            </select>
+            <p class="err" id="f-when-err" hidden>Please choose one.</p>
+          </div>
+          <div class="field">
+            <label for="f-decision">9. Who decides on the purchase? <span class="opt">optional</span></label>
+            <select id="f-decision" name="decision">
+              <option value="">Choose…</option>
+              <option>I decide</option>
+              <option>I recommend, someone else decides</option>
+              <option>A committee or board</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-compare">Are you comparing other tools? <span class="opt">optional</span></label>
+            <select id="f-compare" name="comparing">
+              <option value="">Choose…</option>
+              <option>Yes</option><option>Not yet</option><option>No</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-others">Which ones? <span class="opt">optional</span></label>
+            <input id="f-others" name="other_tools" type="text">
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-notes">10. Anything specific you would like to see in the demo? <span class="opt">optional</span></label>
+          <textarea id="f-notes" name="notes" rows="4"></textarea>
+        </div>
+      </fieldset>
+
+      <div class="form-foot">
+        <button class="btn" type="submit">Send request</button>
+        <p class="muted small">We use your answers only to prepare your demo. This site sets no cookies.</p>
+      </div>
+      <p class="err" id="form-err" role="alert" hidden>Please complete the fields marked above.</p>
+    </form>
+
+    <div id="form-done" class="panel done" hidden tabindex="-1">
+      <div>
+        <h2 class="done-title">Thank you</h2>
+        <p id="done-msg">Your email app should now be open with your answers filled in. Press send there and we will reply to arrange a time.</p>
+        <div id="done-fallback">
+          <p class="mt14 small">If nothing opened, copy your answers and email them to <a id="done-mail" href="mailto:sales@cfooffice365.com">sales@cfooffice365.com</a>.</p>
+          <label class="sr-only" for="done-text">Your answers</label>
+          <textarea id="done-text" class="done-text" rows="10" readonly></textarea>
+          <div class="actions mt14"><button class="btn quiet" type="button" id="copy-btn">Copy answers</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot">
+    <p>&copy; <span id="year">2026</span> CFOoffice365. This site uses no cookies and no analytics. The anomaly detection demo runs on made-up data.</p>
+    <p><a href="consolidation.html">Consolidation</a> &nbsp; <a href="anomaly-detection.html">Anomaly detection</a> &nbsp; <a href="index.html#insights">Writing</a></p>
+  </div>
+</footer>
+<script src="script.js"></script>
+<script src="demo-form.js"></script>
+</body>
+</html>
