@@ -17,6 +17,19 @@
   }
   pains.forEach(function (p) { p.addEventListener("change", limitPains); });
 
+  // Reveal a freeform text box next to any "Other" choice (select option or checkbox).
+  form.querySelectorAll("[data-other-text]").forEach(function (trigger) {
+    var box = document.getElementById(trigger.getAttribute("data-other-text"));
+    if (!box) { return; }
+    function sync() {
+      var show = trigger.type === "checkbox" ? trigger.checked : /^Others?$/.test(trigger.value);
+      box.hidden = !show;
+      if (!show) { box.value = ""; }
+    }
+    trigger.addEventListener("change", sync);
+    sync();
+  });
+
   function setError(el, bad) {
     var err = document.getElementById(el.id + "-err");
     el.setAttribute("aria-invalid", bad ? "true" : "false");
@@ -55,22 +68,34 @@
     var cc = form.elements["phone_cc"] ? form.elements["phone_cc"].value : "";
     return cc ? cc + " " + num : num;
   }
+  function withOther(value, otherVal) {
+    return /^Others?$/.test(value) && otherVal ? value + " (" + otherVal + ")" : value;
+  }
+  function ticksWithOther(name, otherName) {
+    var list = [];
+    form.querySelectorAll('input[name="' + name + '"]:checked').forEach(function (c) { list.push(c.value); });
+    var otherVal = val(otherName);
+    return list.map(function (v) { return withOther(v, otherVal); }).join(", ");
+  }
 
   function summary() {
     var lines = [];
     function add(label, v) { lines.push(label + ": " + (v || "-")); }
     lines.push("CONTACT");
     add("Name", val("name")); add("Email", val("email")); add("Phone", phone());
-    add("Company", val("company")); add("Role", val("role")); add("Country", val("country"));
+    add("Company", val("company"));
+    add("Role", withOther(val("role"), val("role_other"))); add("Country", val("country"));
     lines.push("", "GROUP");
-    add("Consolidation today", val("method"));
+    add("Consolidation today", withOther(val("method"), val("method_other")));
     add("Legal entities", val("entities")); add("Currencies", val("currencies"));
     add("Intercompany", val("intercompany"));
-    add("Accounting standards", ticks("standards")); add("Accounting systems", ticks("systems"));
+    add("Accounting standards", ticksWithOther("standards", "standards_other"));
+    add("Accounting systems", ticksWithOther("systems", "systems_other"));
     lines.push("", "CLOSE AND AUDIT");
     add("Close days", val("close_days"));
     form.querySelectorAll(".sched select").forEach(function (s) { add(s.getAttribute("data-label"), s.value); });
     add("Pain points", ticks("pain"));
+    add("Other pain points", val("pain_other"));
     lines.push("", "PLANS");
     add("Timeframe", val("timeframe")); add("Decision", val("decision"));
     add("Comparing other tools", val("comparing")); add("Which tools", val("other_tools"));

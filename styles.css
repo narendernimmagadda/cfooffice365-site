@@ -263,7 +263,8 @@ section { padding: clamp(64px, 9vw, 112px) 0; }
 .form-foot p { margin: 0; }
 .form-foot .btn { cursor: pointer; }
 .done { display: block; }
-.demo-form[hidden], .done[hidden], .err[hidden] { display: none; }
+.demo-form[hidden], .done[hidden], .err[hidden], .other-text[hidden] { display: none; }
+.other-text { margin-top: 10px; }
 .done-title { font-size: 1.9rem; margin-bottom: 8px; }
 .done-text { font: 400 0.9rem/1.5 ui-monospace, Menlo, Consolas, monospace; margin-top: 8px; }
 .btn[type="button"], .btn[type="submit"] { cursor: pointer; }
